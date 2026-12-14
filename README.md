@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-119 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+124 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -71,6 +71,7 @@ Design editors where a person and an agent work on the same file.
 - [OpenPencil (ZSeven)](https://op.zseven.tech) - Open-source vector design tool where a team of agents builds the sections of a page on a shared canvas in parallel, with design-as-code files and a built-in MCP server for Claude Code and Codex. `Free · open source (MIT) · local · MCP · 7.5k stars · checked 2026-12-08`.
 - [Quant-UX](https://www.quant-ux.com) - Open-source prototyping and user-testing tool whose AI agent adds screens to the canvas from a text description using the project's design tokens, with an MCP server for AI tools. `Free · open source (GPL-3.0) · cloud or self-hosted · MCP · 2.8k stars · checked 2026-12-10`.
 - [OJO](https://ojo.art) - Design agent team workspace that turns ideas or PRDs into wireframes, editable UI and interactive prototypes on a canvas, led by a design-director agent that learns the user's design language. `Freemium · proprietary · cloud · checked 2026-12-11`.
+- [Ivy by FLORA](https://flora.ai/ivy) - FLORA's Mac desktop assistant that works inside Figma, Photoshop, Blender and After Effects from plain-language requests, with each change on its own layer; FLORA MCP connects other agents to its canvases. `Freemium · proprietary · local · MCP · checked 2026-12-14`.
 
 ## Connect agents to design files
 
@@ -106,6 +107,7 @@ Skills, specs and guidelines that change what an agent designs, not only how fas
 - [unslop-anything](https://github.com/erkamyaman/unslop-anything) - Agent skill with 37 detector rules that reviews mobile apps, web apps and websites for AI-looking UI and broken UX, scores the result and fixes shared components while keeping the brand style. `Free · open source (MIT) · local · 2.7k stars · checked 2026-12-04`.
 - [Humane Agentic Design](https://humane.salient.community) - 21 agent skills for a product design method: framing the job, prototyping, design tokens, contrast and typography checks, UX writing, and heuristic review with recorded evidence. `Free · open source (MIT) · local · 44 stars · checked 2026-12-04`.
 - [ui taste](https://www.uitaste.dev) - Claude Code skill with a library of captured screens from well-designed products, the tokens measured on each page, a reference search and a review of what the agent renders against signs of generated UI. `Free · open source (MIT) · local · 76 stars · checked 2026-12-07`.
+- [design-dna](https://github.com/zanwei/design-dna) - Agent skill that turns reference screenshots, images or URLs into a Design DNA JSON of tokens, qualitative style and visual effects, then builds new UI from that profile and your content. `Free · open source (MIT) · local · 2.2k stars · checked 2026-12-14`.
 
 ## Keep output on your design system
 
@@ -155,6 +157,7 @@ Generate, edit and check 3D assets with models and agents.
 - [Crucible](https://crucible.codepawl.com) - Realtime 3D engine for the web with an MCP server, so agents set up geometry, lighting, checks and exports from a scene recipe. `Free · open source (MIT) · local · 1.1k stars · checked 2026-12-03`.
 - [Sculta](https://github.com/wrong-nebula/sculta) - Headless 3D modeling engine in Rust for agents, with a declarative pipe language, boolean operations, a built-in preview renderer, GLB, STEP and 3MF export, a CLI and an MCP server. `Free · open source (GPL-3.0) · local · MCP · 14.1k stars · checked 2026-12-09`.
 - [Rust Blender MCP](https://github.com/EL4CTEO/rust-blender-mcp) - Blender MCP server written in Rust with 21 typed tools for modelling, materials, UVs, baking, animation, rendering and export, where each change is one undo step with rollback on failure. `Free · open source (Apache-2.0) · local · MCP · 1.2k stars · checked 2026-12-11`.
+- [Baku](https://github.com/anomalyco/baku) - Headless Blender for agents with a CLI, an MCP server and a skill; agents edit scenes in Psychoscript, a confined JavaScript version of the bpy API, with snapshots, exact rollback and isolated render workers. `Free · open source (GPL-3.0-or-later) · local · MCP · 472 stars · checked 2026-12-14`.
 
 ## Make vectors and motion
 
@@ -184,6 +187,8 @@ Vector generation, vectorising and agent-driven animation.
 - [Transitions.dev](https://transitions.dev) - Library of UI transitions in CSS, React and TypeScript with an agent skill and CLI that apply them in your project, plus a hosted Builder. `Freemium · licence varies · local or hosted · 6.7k stars · checked 2026-12-03`.
 - [Scrolltide AI Studio](https://github.com/scrolltide/ai-studio-skill) - Claude skill that builds scroll-driven web pages such as frame-sequence films, layered parallax and self-drawing paths from real source builds, then checks screenshots at scroll checkpoints. `Freemium · licence varies · local · 523 stars · checked 2026-12-04`.
 - [Ultramock](https://www.ultramock.io) - Browser studio that turns app, website and SaaS screens into 3D device mockups and motion, with a remote MCP server on Pro that Claude Code, Codex and Cursor can drive in your open editor. `Freemium · proprietary · cloud · MCP · checked 2026-12-07`.
+- [Popcons](https://popcons.dev) - Library of 800+ animated icons and 600+ React components that agents search and install through a CLI or hosted MCP server, with an icon designer skill and validate and export tools for new icons. `Paid · proprietary · cloud · MCP · checked 2026-12-14`.
+- [Archify](https://github.com/tt-a1i/archify) - Agent skill that turns an idea, plan or codebase into an interactive, self-contained HTML diagram in 10 types, from architecture maps and sequence diagrams to ERDs and timelines, validated from typed JSON. `Free · open source (Apache-2.0) · local · 109.7k stars · checked 2026-12-14`.
 
 ## Check what agents built
 
