@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 124 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 129 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -214,6 +214,12 @@ Rust Blender MCP (https://github.com/EL4CTEO/rust-blender-mcp): Blender MCP serv
 
 Baku (https://github.com/anomalyco/baku): Headless Blender for agents with a CLI, an MCP server and a skill; agents edit scenes in Psychoscript, a confined JavaScript version of the bpy API, with snapshots, exact rollback and isolated render workers. It is free and open source under GPL-3.0-or-later. Runs: local. It is an MCP server or ships one. Link checked 2026-12-14.
 
+Blender MCP (Blender Lab) (https://www.blender.org/lab/mcp-server/): Blender's own MCP server from Blender Lab, with a Blender add-on, that lets an MCP client inspect and edit a running Blender scene through the Python API and bundled manual and API docs. It is free and open source under GPL-3.0-or-later. Runs: local. It is an MCP server or ships one. Link checked 2026-12-15.
+
+GeoMeshy (https://github.com/LucasLuchetta/GeoMeshy): Rust engine where agents write 3D models as code in a declarative language or Rhai, with CPU renders, geometry checks, GLB/OBJ/STL export and an MCP server; no GPU or Blender needed. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Link checked 2026-12-15.
+
+Unrender (https://github.com/chingswy/unrender): Agent skill that rebuilds a photographed object or scene as editable Blender Python code in checked layers, then renders it in Cycles from the photo's camera and from new views. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex. Link checked 2026-12-15.
+
 ## Make vectors and motion
 
 Vector generation, vectorising and agent-driven animation.
@@ -270,6 +276,8 @@ Popcons (https://popcons.dev): Library of 800+ animated icons and 600+ React com
 
 Archify (https://github.com/tt-a1i/archify): Agent skill that turns an idea, plan or codebase into an interactive, self-contained HTML diagram in 10 types, from architecture maps and sequence diagrams to ERDs and timelines, validated from typed JSON. It is free and open source under Apache-2.0. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-14.
 
+motionmaxxing (https://github.com/Tejashmakwana/motionmaxxing): Agent skill for launch films, product promos and kinetic type that captures a brand from its website, animates with measured timing, renders locally from HTML and checks the render with scripts. It is free and open source under Apache-2.0. Runs: local. Its docs name Claude Code. Link checked 2026-12-15.
+
 ## Check what agents built
 
 Screenshots, accessibility checks and user flows, so an agent can verify its own output.
@@ -285,3 +293,5 @@ DESIGN:OS code2flow (https://github.com/jangtrinh/design-os-code2flow): Turns a 
 Rounds (https://github.com/krispuckett/rounds): Local canvas for macOS that collects the screens and pages from every Claude Code session; notes pinned on a screen go back to the session that made it. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code. Link checked 2026-11-24.
 
 Agentation (https://www.agentation.com): In-page toolbar for annotating UI elements that turns each note into selectors, source paths, component tree and computed styles for coding agents, with an MCP server so agents can read and resolve the notes. It is free and source-available under PolyForm Shield 1.0.0. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-11.
+
+Sunzu (https://sunzu.com): Usability and concept tests run by simulated users on Figma or ProtoPie prototypes, websites, localhost apps and mobile builds, from the web, an MCP server, a CLI or CI on each pull request. It is paid and proprietary. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Cursor. Link checked 2026-12-15.

@@ -3074,3 +3074,123 @@ tools:
   last_checked: '2026-12-14'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: blender-lab-mcp
+  name: Blender MCP (Blender Lab)
+  url: https://www.blender.org/lab/mcp-server/
+  job: make-3d
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source, no paid plan
+  licence: GPL-3.0-or-later
+  licence_class: open-source
+  agents_named_in_docs: []
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://projects.blender.org/lab/blender_mcp (LICENSE)
+  description: Blender's own MCP server from Blender Lab, with a Blender add-on, that lets an MCP client inspect and edit a running Blender scene through the Python API and bundled manual and API docs.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-15'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: geomeshy
+  name: GeoMeshy
+  url: https://github.com/LucasLuchetta/GeoMeshy
+  job: make-3d
+  kind: cli
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT)
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs: []
+  repo: LucasLuchetta/GeoMeshy
+  stars: 207
+  last_push: '2026-12-15'
+  price_source: public repo and its licence file
+  description: Rust engine where agents write 3D models as code in a declarative language or Rhai, with CPU renders, geometry checks, GLB/OBJ/STL export and an MCP server; no GPU or Blender needed.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-15'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: unrender
+  name: Unrender
+  url: https://github.com/chingswy/unrender
+  job: make-3d
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT)
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: chingswy/unrender
+  stars: 256
+  last_push: '2026-12-09'
+  price_source: public repo and its licence file
+  description: Agent skill that rebuilds a photographed object or scene as editable Blender Python code in checked layers, then renders it in Cycles from the photo's camera and from new views.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-15'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: motionmaxxing
+  name: motionmaxxing
+  url: https://github.com/Tejashmakwana/motionmaxxing
+  job: make-vectors-and-motion
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (Apache-2.0)
+  licence: Apache-2.0
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  repo: Tejashmakwana/motionmaxxing
+  stars: 2242
+  last_push: '2026-10-06'
+  price_source: public repo and its licence file
+  description: Agent skill for launch films, product promos and kinetic type that captures a brand from its website, animates with measured timing, renders locally from HTML and checks the render with scripts.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-15'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: sunzu
+  name: Sunzu
+  url: https://sunzu.com
+  job: check-what-agents-built
+  kind: app
+  mcp_server: 'yes'
+  runs: cloud
+  price_model: paid
+  price_checked: true
+  price_note: Solo $20/month (first month free), Team $100/month, Enterprise from $2,000/month
+  licence: proprietary
+  licence_class: proprietary
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://sunzu.com/pricing/
+  description: Usability and concept tests run by simulated users on Figma or ProtoPie prototypes, websites, localhost apps and mobile builds, from the web, an MCP server, a CLI or CI on each pull request.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-15'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed

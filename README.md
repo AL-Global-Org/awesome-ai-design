@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-124 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+129 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -158,6 +158,9 @@ Generate, edit and check 3D assets with models and agents.
 - [Sculta](https://github.com/wrong-nebula/sculta) - Headless 3D modeling engine in Rust for agents, with a declarative pipe language, boolean operations, a built-in preview renderer, GLB, STEP and 3MF export, a CLI and an MCP server. `Free · open source (GPL-3.0) · local · MCP · 14.1k stars · checked 2026-12-09`.
 - [Rust Blender MCP](https://github.com/EL4CTEO/rust-blender-mcp) - Blender MCP server written in Rust with 21 typed tools for modelling, materials, UVs, baking, animation, rendering and export, where each change is one undo step with rollback on failure. `Free · open source (Apache-2.0) · local · MCP · 1.2k stars · checked 2026-12-11`.
 - [Baku](https://github.com/anomalyco/baku) - Headless Blender for agents with a CLI, an MCP server and a skill; agents edit scenes in Psychoscript, a confined JavaScript version of the bpy API, with snapshots, exact rollback and isolated render workers. `Free · open source (GPL-3.0-or-later) · local · MCP · 472 stars · checked 2026-12-14`.
+- [Blender MCP (Blender Lab)](https://www.blender.org/lab/mcp-server/) - Blender's own MCP server from Blender Lab, with a Blender add-on, that lets an MCP client inspect and edit a running Blender scene through the Python API and bundled manual and API docs. `Free · open source (GPL-3.0-or-later) · local · MCP · checked 2026-12-15`.
+- [GeoMeshy](https://github.com/LucasLuchetta/GeoMeshy) - Rust engine where agents write 3D models as code in a declarative language or Rhai, with CPU renders, geometry checks, GLB/OBJ/STL export and an MCP server; no GPU or Blender needed. `Free · open source (MIT) · local · MCP · 207 stars · checked 2026-12-15`.
+- [Unrender](https://github.com/chingswy/unrender) - Agent skill that rebuilds a photographed object or scene as editable Blender Python code in checked layers, then renders it in Cycles from the photo's camera and from new views. `Free · open source (MIT) · local · 256 stars · checked 2026-12-15`.
 
 ## Make vectors and motion
 
@@ -189,6 +192,7 @@ Vector generation, vectorising and agent-driven animation.
 - [Ultramock](https://www.ultramock.io) - Browser studio that turns app, website and SaaS screens into 3D device mockups and motion, with a remote MCP server on Pro that Claude Code, Codex and Cursor can drive in your open editor. `Freemium · proprietary · cloud · MCP · checked 2026-12-07`.
 - [Popcons](https://popcons.dev) - Library of 800+ animated icons and 600+ React components that agents search and install through a CLI or hosted MCP server, with an icon designer skill and validate and export tools for new icons. `Paid · proprietary · cloud · MCP · checked 2026-12-14`.
 - [Archify](https://github.com/tt-a1i/archify) - Agent skill that turns an idea, plan or codebase into an interactive, self-contained HTML diagram in 10 types, from architecture maps and sequence diagrams to ERDs and timelines, validated from typed JSON. `Free · open source (Apache-2.0) · local · 109.7k stars · checked 2026-12-14`.
+- [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) - Agent skill for launch films, product promos and kinetic type that captures a brand from its website, animates with measured timing, renders locally from HTML and checks the render with scripts. `Free · open source (Apache-2.0) · local · 2.2k stars · checked 2026-12-15`.
 
 ## Check what agents built
 
@@ -200,6 +204,7 @@ Screenshots, accessibility checks and user flows, so an agent can verify its own
 - [DESIGN:OS code2flow](https://github.com/jangtrinh/design-os-code2flow) - Turns a Next.js codebase into a user-flow canvas with real screenshots per screen and code-evidenced transitions, 100% local. Disclosure: made by the maintainer of this list. `FREE · source-available (PolyForm Shield) · local · 9 stars · checked 2026-11-10`.
 - [Rounds](https://github.com/krispuckett/rounds) - Local canvas for macOS that collects the screens and pages from every Claude Code session; notes pinned on a screen go back to the session that made it. `Free · open source (MIT) · local · MCP · 82 stars · checked 2026-11-24`.
 - [Agentation](https://www.agentation.com) - In-page toolbar for annotating UI elements that turns each note into selectors, source paths, component tree and computed styles for coding agents, with an MCP server so agents can read and resolve the notes. `Free · source-available (PolyForm Shield 1.0.0) · local · MCP · 5.6k stars · checked 2026-12-11`.
+- [Sunzu](https://sunzu.com) - Usability and concept tests run by simulated users on Figma or ProtoPie prototypes, websites, localhost apps and mobile builds, from the web, an MCP server, a CLI or CI on each pull request. `Paid · proprietary · cloud · MCP · checked 2026-12-15`.
 
 ## Compare: agent access to design files
 
