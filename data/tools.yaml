@@ -3194,3 +3194,52 @@ tools:
   last_checked: '2026-12-15'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: quiverai
+  name: QuiverAI
+  url: https://quiver.ai
+  job: make-vectors-and-motion
+  kind: app
+  mcp_server: 'yes'
+  runs: cloud
+  price_model: freemium
+  price_checked: true
+  price_note: Free plan ($0, 100 credits/week); Go $8/month, Plus $20/month, Pro $40/month (monthly billing)
+  licence: proprietary
+  licence_class: proprietary
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://quiver.ai/pricing
+  description: Generates, vectorizes, edits and animates editable SVGs and matching icon sets with its Arrow models, from a web canvas, an API, a CLI or an MCP server.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-16'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: dream-loop
+  name: dream-loop
+  url: https://github.com/achimala/dream-loop
+  job: make-3d
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT)
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Codex
+  repo: achimala/dream-loop
+  stars: 2807
+  last_push: '2026-12-02'
+  price_source: public repo and its licence file
+  description: Agent skill that generates a target screenshot, builds a 3D scene or app toward it (optionally in Blender) and has a separate critic agent compare the result to the target until it matches.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-16'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed

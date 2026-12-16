@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-129 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+131 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -161,6 +161,7 @@ Generate, edit and check 3D assets with models and agents.
 - [Blender MCP (Blender Lab)](https://www.blender.org/lab/mcp-server/) - Blender's own MCP server from Blender Lab, with a Blender add-on, that lets an MCP client inspect and edit a running Blender scene through the Python API and bundled manual and API docs. `Free · open source (GPL-3.0-or-later) · local · MCP · checked 2026-12-15`.
 - [GeoMeshy](https://github.com/LucasLuchetta/GeoMeshy) - Rust engine where agents write 3D models as code in a declarative language or Rhai, with CPU renders, geometry checks, GLB/OBJ/STL export and an MCP server; no GPU or Blender needed. `Free · open source (MIT) · local · MCP · 207 stars · checked 2026-12-15`.
 - [Unrender](https://github.com/chingswy/unrender) - Agent skill that rebuilds a photographed object or scene as editable Blender Python code in checked layers, then renders it in Cycles from the photo's camera and from new views. `Free · open source (MIT) · local · 256 stars · checked 2026-12-15`.
+- [dream-loop](https://github.com/achimala/dream-loop) - Agent skill that generates a target screenshot, builds a 3D scene or app toward it (optionally in Blender) and has a separate critic agent compare the result to the target until it matches. `Free · open source (MIT) · local · 2.8k stars · checked 2026-12-16`.
 
 ## Make vectors and motion
 
@@ -193,6 +194,7 @@ Vector generation, vectorising and agent-driven animation.
 - [Popcons](https://popcons.dev) - Library of 800+ animated icons and 600+ React components that agents search and install through a CLI or hosted MCP server, with an icon designer skill and validate and export tools for new icons. `Paid · proprietary · cloud · MCP · checked 2026-12-14`.
 - [Archify](https://github.com/tt-a1i/archify) - Agent skill that turns an idea, plan or codebase into an interactive, self-contained HTML diagram in 10 types, from architecture maps and sequence diagrams to ERDs and timelines, validated from typed JSON. `Free · open source (Apache-2.0) · local · 109.7k stars · checked 2026-12-14`.
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) - Agent skill for launch films, product promos and kinetic type that captures a brand from its website, animates with measured timing, renders locally from HTML and checks the render with scripts. `Free · open source (Apache-2.0) · local · 2.2k stars · checked 2026-12-15`.
+- [QuiverAI](https://quiver.ai) - Generates, vectorizes, edits and animates editable SVGs and matching icon sets with its Arrow models, from a web canvas, an API, a CLI or an MCP server. `Freemium · proprietary · cloud · MCP · checked 2026-12-16`.
 
 ## Check what agents built
 

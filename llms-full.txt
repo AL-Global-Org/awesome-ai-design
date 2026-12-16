@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 129 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 131 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -220,6 +220,8 @@ GeoMeshy (https://github.com/LucasLuchetta/GeoMeshy): Rust engine where agents w
 
 Unrender (https://github.com/chingswy/unrender): Agent skill that rebuilds a photographed object or scene as editable Blender Python code in checked layers, then renders it in Cycles from the photo's camera and from new views. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex. Link checked 2026-12-15.
 
+dream-loop (https://github.com/achimala/dream-loop): Agent skill that generates a target screenshot, builds a 3D scene or app toward it (optionally in Blender) and has a separate critic agent compare the result to the target until it matches. It is free and open source under MIT. Runs: local. Its docs name Codex. Link checked 2026-12-16.
+
 ## Make vectors and motion
 
 Vector generation, vectorising and agent-driven animation.
@@ -277,6 +279,8 @@ Popcons (https://popcons.dev): Library of 800+ animated icons and 600+ React com
 Archify (https://github.com/tt-a1i/archify): Agent skill that turns an idea, plan or codebase into an interactive, self-contained HTML diagram in 10 types, from architecture maps and sequence diagrams to ERDs and timelines, validated from typed JSON. It is free and open source under Apache-2.0. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-14.
 
 motionmaxxing (https://github.com/Tejashmakwana/motionmaxxing): Agent skill for launch films, product promos and kinetic type that captures a brand from its website, animates with measured timing, renders locally from HTML and checks the render with scripts. It is free and open source under Apache-2.0. Runs: local. Its docs name Claude Code. Link checked 2026-12-15.
+
+QuiverAI (https://quiver.ai): Generates, vectorizes, edits and animates editable SVGs and matching icon sets with its Arrow models, from a web canvas, an API, a CLI or an MCP server. It is freemium and proprietary. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-16.
 
 ## Check what agents built
 
