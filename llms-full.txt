@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 131 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 134 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -174,6 +174,8 @@ Locofy (https://www.locofy.ai): Turns designs into front-end code for React, Nex
 
 Builder.io Visual Copilot (https://www.builder.io/figma-to-code): Converts design files to code in your framework and maps them to your components. It is freemium and proprietary. Runs: cloud. Its docs name Cursor. Link checked 2026-11-10.
 
+Tempo (https://www.tempo.new/): Desktop app with a canvas where each frame is a live React route or component from your codebase; edits on the canvas, or by Claude or Codex, are written back to the source files. It is freemium and proprietary. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-17.
+
 ## Make 3D with agents
 
 Generate, edit and check 3D assets with models and agents.
@@ -221,6 +223,8 @@ GeoMeshy (https://github.com/LucasLuchetta/GeoMeshy): Rust engine where agents w
 Unrender (https://github.com/chingswy/unrender): Agent skill that rebuilds a photographed object or scene as editable Blender Python code in checked layers, then renders it in Cycles from the photo's camera and from new views. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex. Link checked 2026-12-15.
 
 dream-loop (https://github.com/achimala/dream-loop): Agent skill that generates a target screenshot, builds a 3D scene or app toward it (optionally in Blender) and has a separate critic agent compare the result to the target until it matches. It is free and open source under MIT. Runs: local. Its docs name Codex. Link checked 2026-12-16.
+
+Oda (https://overthe.xyz/): 3D world builder where a connected coding agent writes three.js scenes in TypeScript, can script Blender headlessly for models, checks its output from screenshots and publishes the world to a shared web feed. It is of unverified price and of unclear licence. Runs: cloud or local. Its docs name Claude Code, Codex. Link checked 2026-12-17.
 
 ## Make vectors and motion
 
@@ -281,6 +285,8 @@ Archify (https://github.com/tt-a1i/archify): Agent skill that turns an idea, pla
 motionmaxxing (https://github.com/Tejashmakwana/motionmaxxing): Agent skill for launch films, product promos and kinetic type that captures a brand from its website, animates with measured timing, renders locally from HTML and checks the render with scripts. It is free and open source under Apache-2.0. Runs: local. Its docs name Claude Code. Link checked 2026-12-15.
 
 QuiverAI (https://quiver.ai): Generates, vectorizes, edits and animates editable SVGs and matching icon sets with its Arrow models, from a web canvas, an API, a CLI or an MCP server. It is freemium and proprietary. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-16.
+
+Anime.js Editor (https://animejs.com/editor): Local visual editor for Anime.js animations that saves edits into your code and picks up changes a coding agent makes to the same files. It is free and proprietary. Runs: local. Link checked 2026-12-17.
 
 ## Check what agents built
 

@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-131 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+134 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -135,6 +135,7 @@ Convert a finished design into production front-end code.
 - [Anima](https://www.animaapp.com) - Converts design files into React, HTML and Vue code with an AI coding layer. `Freemium · proprietary · cloud · checked 2026-11-10`.
 - [Locofy](https://www.locofy.ai) - Turns designs into front-end code for React, Next.js, React Native and more. `Price unverified · proprietary · cloud · checked 2026-11-10`.
 - [Builder.io Visual Copilot](https://www.builder.io/figma-to-code) - Converts design files to code in your framework and maps them to your components. `Freemium · proprietary · cloud · checked 2026-11-10`.
+- [Tempo](https://www.tempo.new/) - Desktop app with a canvas where each frame is a live React route or component from your codebase; edits on the canvas, or by Claude or Codex, are written back to the source files. `Freemium · proprietary · local · MCP · checked 2026-12-17`.
 
 ## Make 3D with agents
 
@@ -162,6 +163,7 @@ Generate, edit and check 3D assets with models and agents.
 - [GeoMeshy](https://github.com/LucasLuchetta/GeoMeshy) - Rust engine where agents write 3D models as code in a declarative language or Rhai, with CPU renders, geometry checks, GLB/OBJ/STL export and an MCP server; no GPU or Blender needed. `Free · open source (MIT) · local · MCP · 207 stars · checked 2026-12-15`.
 - [Unrender](https://github.com/chingswy/unrender) - Agent skill that rebuilds a photographed object or scene as editable Blender Python code in checked layers, then renders it in Cycles from the photo's camera and from new views. `Free · open source (MIT) · local · 256 stars · checked 2026-12-15`.
 - [dream-loop](https://github.com/achimala/dream-loop) - Agent skill that generates a target screenshot, builds a 3D scene or app toward it (optionally in Blender) and has a separate critic agent compare the result to the target until it matches. `Free · open source (MIT) · local · 2.8k stars · checked 2026-12-16`.
+- [Oda](https://overthe.xyz/) - 3D world builder where a connected coding agent writes three.js scenes in TypeScript, can script Blender headlessly for models, checks its output from screenshots and publishes the world to a shared web feed. `Price unverified · licence unclear · cloud or local · checked 2026-12-17`.
 
 ## Make vectors and motion
 
@@ -195,6 +197,7 @@ Vector generation, vectorising and agent-driven animation.
 - [Archify](https://github.com/tt-a1i/archify) - Agent skill that turns an idea, plan or codebase into an interactive, self-contained HTML diagram in 10 types, from architecture maps and sequence diagrams to ERDs and timelines, validated from typed JSON. `Free · open source (Apache-2.0) · local · 109.7k stars · checked 2026-12-14`.
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) - Agent skill for launch films, product promos and kinetic type that captures a brand from its website, animates with measured timing, renders locally from HTML and checks the render with scripts. `Free · open source (Apache-2.0) · local · 2.2k stars · checked 2026-12-15`.
 - [QuiverAI](https://quiver.ai) - Generates, vectorizes, edits and animates editable SVGs and matching icon sets with its Arrow models, from a web canvas, an API, a CLI or an MCP server. `Freemium · proprietary · cloud · MCP · checked 2026-12-16`.
+- [Anime.js Editor](https://animejs.com/editor) - Local visual editor for Anime.js animations that saves edits into your code and picks up changes a coding agent makes to the same files. `Free · proprietary · local · checked 2026-12-17`.
 
 ## Check what agents built
 

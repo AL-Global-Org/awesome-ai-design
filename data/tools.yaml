@@ -3243,3 +3243,78 @@ tools:
   last_checked: '2026-12-16'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: tempo
+  name: Tempo
+  url: https://www.tempo.new/
+  job: design-to-code
+  kind: desktop-app
+  mcp_server: 'yes'
+  runs: local
+  price_model: freemium
+  price_checked: true
+  price_note: Free plan ($0, unlimited canvases and MCP tool calls); Pro $50/month; Team $200/month; Enterprise custom
+  licence: proprietary
+  licence_class: proprietary
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://www.tempo.new/pricing
+  description: Desktop app with a canvas where each frame is a live React route or component from your codebase; edits on the canvas, or by Claude or Codex, are written back to the source files.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-17'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: oda
+  name: Oda
+  url: https://overthe.xyz/
+  job: make-3d
+  kind: app
+  mcp_server: mentioned-on-page
+  runs: cloud or local
+  price_model: unverified
+  price_checked: false
+  price_note: Price unverified (launch post says free; no pricing page found)
+  licence: unclear
+  licence_class: unclear
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://overthe.xyz/ (no pricing page)
+  description: 3D world builder where a connected coding agent writes three.js scenes in TypeScript, can script Blender headlessly for models, checks its output from screenshots and publishes the world
+    to a shared web feed.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-17'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: animejs-editor
+  name: Anime.js Editor
+  url: https://animejs.com/editor
+  job: make-vectors-and-motion
+  kind: app
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Free to use under the Anime.js Editor License; paid Editor Kit adds features
+  licence: Anime.js Editor License (free to use, no modification)
+  licence_class: proprietary
+  agents_named_in_docs: []
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://unpkg.com/@animatorkit/editor@1.2.0/LICENSE.md
+  description: Local visual editor for Anime.js animations that saves edits into your code and picks up changes a coding agent makes to the same files.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-17'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
