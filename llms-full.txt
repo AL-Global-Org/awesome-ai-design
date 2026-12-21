@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 134 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 139 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -71,6 +71,10 @@ Quant-UX (https://www.quant-ux.com): Open-source prototyping and user-testing to
 OJO (https://ojo.art): Design agent team workspace that turns ideas or PRDs into wireframes, editable UI and interactive prototypes on a canvas, led by a design-director agent that learns the user's design language. It is freemium and proprietary. Runs: cloud. Link checked 2026-12-11.
 
 Ivy by FLORA (https://flora.ai/ivy): FLORA's Mac desktop assistant that works inside Figma, Photoshop, Blender and After Effects from plain-language requests, with each change on its own layer; FLORA MCP connects other agents to its canvases. It is freemium and proprietary. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-14.
+
+Elyx (https://elyx.design): Desktop design canvas for macOS, Windows and Linux where designs are plain-text .elyx files kept with the code; built-in agents and Claude Code or Codex edit them through the elyx CLI and agent skills. It is freemium and licensed per component. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-21.
+
+Lukis (https://lukis.io): Open-source browser design editor (Rust and WebAssembly) for posters, icon packs and bilingual campaigns, with versioning, design checks and MCP connections that let Claude Code or Codex propose edits you approve. It is free and open source under AGPL-3.0-only. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-21.
 
 ## Connect agents to design files
 
@@ -226,6 +230,10 @@ dream-loop (https://github.com/achimala/dream-loop): Agent skill that generates 
 
 Oda (https://overthe.xyz/): 3D world builder where a connected coding agent writes three.js scenes in TypeScript, can script Blender headlessly for models, checks its output from screenshots and publishes the world to a shared web feed. It is of unverified price and of unclear licence. Runs: cloud or local. Its docs name Claude Code, Codex. Link checked 2026-12-17.
 
+Greenware (https://greenware.dev): Python toolkit for building revisable 3D game assets and scenes from code, with a CLI, a local MCP server and agent skills, exporting glTF bundles. It is free and licensed per component. Runs: local. It is an MCP server or ships one. Its docs name Codex, Claude Code, Cursor. Link checked 2026-12-21.
+
+viczx-sculpt (https://github.com/viczx1/viczx-sculpt): Text-to-3D modelling engine in Rust for AI agents that turns scripts into textured, rigged glTF models, with a CLI and an MCP server, no GPU or Blender required. It is free and open source under GPL-3.0. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Cursor, Codex. Link checked 2026-12-21.
+
 ## Make vectors and motion
 
 Vector generation, vectorising and agent-driven animation.
@@ -287,6 +295,8 @@ motionmaxxing (https://github.com/Tejashmakwana/motionmaxxing): Agent skill for 
 QuiverAI (https://quiver.ai): Generates, vectorizes, edits and animates editable SVGs and matching icon sets with its Arrow models, from a web canvas, an API, a CLI or an MCP server. It is freemium and proprietary. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-16.
 
 Anime.js Editor (https://animejs.com/editor): Local visual editor for Anime.js animations that saves edits into your code and picks up changes a coding agent makes to the same files. It is free and proprietary. Runs: local. Link checked 2026-12-17.
+
+svgdiagram (https://svgdiagram.ai): Library of 1,073 SVG diagram templates that an agent fills from JSON and renders locally, with a CLI, a stdio MCP server, an agent skill, a JS SDK and a browser editor. It is freemium and open source under AGPL-3.0 with output grant for generated diagrams. Runs: local or hosted. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-21.
 
 ## Check what agents built
 

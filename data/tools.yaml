@@ -3074,6 +3074,59 @@ tools:
   last_checked: '2026-12-14'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: elyx
+  name: Elyx
+  url: https://elyx.design
+  job: design-with-agents
+  kind: desktop-app
+  mcp_server: no-evidence
+  runs: local
+  price_model: freemium
+  price_checked: true
+  price_note: Free €0 (editor for macOS, Windows and Linux, CLI for any agent, plugins for Claude Code and Codex); Pro €20 per seat/month
+  licence: proprietary (desktop app and CLI); MIT (agent skills, elyx-design/agents)
+  licence_class: mixed
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: elyx-design/agents
+  stars: 37
+  last_push: '2026-12-18'
+  price_source: https://elyx.design/#pricing
+  description: Desktop design canvas for macOS, Windows and Linux where designs are plain-text .elyx files kept with the code; built-in agents and Claude Code or Codex edit them through the elyx CLI and
+    agent skills.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-21'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: lukis
+  name: Lukis
+  url: https://lukis.io
+  job: design-with-agents
+  kind: app
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (AGPL-3.0-only), no account needed; no paid plan listed
+  licence: AGPL-3.0-only
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: enonforetsam/lukis-community
+  stars: 33
+  last_push: '2026-12-20'
+  price_source: https://lukis.io and repo README
+  description: Open-source browser design editor (Rust and WebAssembly) for posters, icon packs and bilingual campaigns, with versioning, design checks and MCP connections that let Claude Code or Codex
+    propose edits you approve.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-21'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
 - slug: blender-lab-mcp
   name: Blender MCP (Blender Lab)
   url: https://www.blender.org/lab/mcp-server/
@@ -3295,6 +3348,58 @@ tools:
   last_checked: '2026-12-17'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: greenware
+  name: Greenware
+  url: https://greenware.dev
+  job: make-3d
+  kind: cli
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source, no paid plan
+  licence: Apache-2.0 (core) + GPL-3.0-or-later (Blender add-on)
+  licence_class: mixed
+  agents_named_in_docs:
+  - Codex
+  - Claude Code
+  - Cursor
+  repo: instruktlabs/greenware
+  stars: 30
+  last_push: '2026-12-21'
+  price_source: https://github.com/instruktlabs/greenware
+  description: Python toolkit for building revisable 3D game assets and scenes from code, with a CLI, a local MCP server and agent skills, exporting glTF bundles.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-21'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: viczx-sculpt
+  name: viczx-sculpt
+  url: https://github.com/viczx1/viczx-sculpt
+  job: make-3d
+  kind: cli
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source, no paid plan
+  licence: GPL-3.0
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  - Codex
+  repo: viczx1/viczx-sculpt
+  stars: 25
+  last_push: '2026-12-18'
+  price_source: https://github.com/viczx1/viczx-sculpt
+  description: Text-to-3D modelling engine in Rust for AI agents that turns scripts into textured, rigged glTF models, with a CLI and an MCP server, no GPU or Blender required.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-21'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
 - slug: animejs-editor
   name: Anime.js Editor
   url: https://animejs.com/editor
@@ -3316,5 +3421,30 @@ tools:
   archived: null
   link_status: 200
   last_checked: '2026-12-17'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: svgdiagram
+  name: svgdiagram
+  url: https://svgdiagram.ai
+  job: make-vectors-and-motion
+  kind: cli-and-skills
+  mcp_server: 'yes'
+  runs: local or hosted
+  price_model: freemium
+  price_checked: true
+  price_note: Templates, editor and agent use free with no account; free account adds 30 AI template fills and 3 credits/month; 25 credits $10 one-time; no subscription
+  licence: AGPL-3.0 with output grant for generated diagrams
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: tonyzedginidze/svgdiagram
+  stars: 220
+  last_push: '2026-12-14'
+  price_source: https://svgdiagram.ai (FAQ)
+  description: Library of 1,073 SVG diagram templates that an agent fills from JSON and renders locally, with a CLI, a stdio MCP server, an agent skill, a JS SDK and a browser editor.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed

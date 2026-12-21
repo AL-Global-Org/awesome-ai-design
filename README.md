@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-134 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+139 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -72,6 +72,8 @@ Design editors where a person and an agent work on the same file.
 - [Quant-UX](https://www.quant-ux.com) - Open-source prototyping and user-testing tool whose AI agent adds screens to the canvas from a text description using the project's design tokens, with an MCP server for AI tools. `Free · open source (GPL-3.0) · cloud or self-hosted · MCP · 2.8k stars · checked 2026-12-10`.
 - [OJO](https://ojo.art) - Design agent team workspace that turns ideas or PRDs into wireframes, editable UI and interactive prototypes on a canvas, led by a design-director agent that learns the user's design language. `Freemium · proprietary · cloud · checked 2026-12-11`.
 - [Ivy by FLORA](https://flora.ai/ivy) - FLORA's Mac desktop assistant that works inside Figma, Photoshop, Blender and After Effects from plain-language requests, with each change on its own layer; FLORA MCP connects other agents to its canvases. `Freemium · proprietary · local · MCP · checked 2026-12-14`.
+- [Elyx](https://elyx.design) - Desktop design canvas for macOS, Windows and Linux where designs are plain-text .elyx files kept with the code; built-in agents and Claude Code or Codex edit them through the elyx CLI and agent skills. `Freemium · licence varies · local · 37 stars · checked 2026-12-21`.
+- [Lukis](https://lukis.io) - Open-source browser design editor (Rust and WebAssembly) for posters, icon packs and bilingual campaigns, with versioning, design checks and MCP connections that let Claude Code or Codex propose edits you approve. `Free · open source (AGPL-3.0-only) · local · MCP · 33 stars · checked 2026-12-21`.
 
 ## Connect agents to design files
 
@@ -164,6 +166,8 @@ Generate, edit and check 3D assets with models and agents.
 - [Unrender](https://github.com/chingswy/unrender) - Agent skill that rebuilds a photographed object or scene as editable Blender Python code in checked layers, then renders it in Cycles from the photo's camera and from new views. `Free · open source (MIT) · local · 256 stars · checked 2026-12-15`.
 - [dream-loop](https://github.com/achimala/dream-loop) - Agent skill that generates a target screenshot, builds a 3D scene or app toward it (optionally in Blender) and has a separate critic agent compare the result to the target until it matches. `Free · open source (MIT) · local · 2.8k stars · checked 2026-12-16`.
 - [Oda](https://overthe.xyz/) - 3D world builder where a connected coding agent writes three.js scenes in TypeScript, can script Blender headlessly for models, checks its output from screenshots and publishes the world to a shared web feed. `Price unverified · licence unclear · cloud or local · checked 2026-12-17`.
+- [Greenware](https://greenware.dev) - Python toolkit for building revisable 3D game assets and scenes from code, with a CLI, a local MCP server and agent skills, exporting glTF bundles. `Free · licence varies · local · MCP · 30 stars · checked 2026-12-21`.
+- [viczx-sculpt](https://github.com/viczx1/viczx-sculpt) - Text-to-3D modelling engine in Rust for AI agents that turns scripts into textured, rigged glTF models, with a CLI and an MCP server, no GPU or Blender required. `Free · open source (GPL-3.0) · local · MCP · 25 stars · checked 2026-12-21`.
 
 ## Make vectors and motion
 
@@ -198,6 +202,7 @@ Vector generation, vectorising and agent-driven animation.
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) - Agent skill for launch films, product promos and kinetic type that captures a brand from its website, animates with measured timing, renders locally from HTML and checks the render with scripts. `Free · open source (Apache-2.0) · local · 2.2k stars · checked 2026-12-15`.
 - [QuiverAI](https://quiver.ai) - Generates, vectorizes, edits and animates editable SVGs and matching icon sets with its Arrow models, from a web canvas, an API, a CLI or an MCP server. `Freemium · proprietary · cloud · MCP · checked 2026-12-16`.
 - [Anime.js Editor](https://animejs.com/editor) - Local visual editor for Anime.js animations that saves edits into your code and picks up changes a coding agent makes to the same files. `Free · proprietary · local · checked 2026-12-17`.
+- [svgdiagram](https://svgdiagram.ai) - Library of 1,073 SVG diagram templates that an agent fills from JSON and renders locally, with a CLI, a stdio MCP server, an agent skill, a JS SDK and a browser editor. `Freemium · open source (AGPL-3.0 with output grant for generated diagrams) · local or hosted · MCP · 220 stars · checked 2026-12-21`.
 
 ## Check what agents built
 
