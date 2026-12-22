@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-139 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+144 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -110,6 +110,7 @@ Skills, specs and guidelines that change what an agent designs, not only how fas
 - [Humane Agentic Design](https://humane.salient.community) - 21 agent skills for a product design method: framing the job, prototyping, design tokens, contrast and typography checks, UX writing, and heuristic review with recorded evidence. `Free · open source (MIT) · local · 44 stars · checked 2026-12-04`.
 - [ui taste](https://www.uitaste.dev) - Claude Code skill with a library of captured screens from well-designed products, the tokens measured on each page, a reference search and a review of what the agent renders against signs of generated UI. `Free · open source (MIT) · local · 76 stars · checked 2026-12-07`.
 - [design-dna](https://github.com/zanwei/design-dna) - Agent skill that turns reference screenshots, images or URLs into a Design DNA JSON of tokens, qualitative style and visual effects, then builds new UI from that profile and your content. `Free · open source (MIT) · local · 2.2k stars · checked 2026-12-14`.
+- [Dashboard Design](https://github.com/abdiraimov-otabek/dashboard-design-skill) - Agent skill for designing, building and screenshot-auditing data dashboards in React with Tailwind v4 and SwiftUI with Swift Charts. `Free · open source (MIT) · local · 1.6k stars · checked 2026-12-22`.
 
 ## Keep output on your design system
 
@@ -168,6 +169,9 @@ Generate, edit and check 3D assets with models and agents.
 - [Oda](https://overthe.xyz/) - 3D world builder where a connected coding agent writes three.js scenes in TypeScript, can script Blender headlessly for models, checks its output from screenshots and publishes the world to a shared web feed. `Price unverified · licence unclear · cloud or local · checked 2026-12-17`.
 - [Greenware](https://greenware.dev) - Python toolkit for building revisable 3D game assets and scenes from code, with a CLI, a local MCP server and agent skills, exporting glTF bundles. `Free · licence varies · local · MCP · 30 stars · checked 2026-12-21`.
 - [viczx-sculpt](https://github.com/viczx1/viczx-sculpt) - Text-to-3D modelling engine in Rust for AI agents that turns scripts into textured, rigged glTF models, with a CLI and an MCP server, no GPU or Blender required. `Free · open source (GPL-3.0) · local · MCP · 25 stars · checked 2026-12-21`.
+- [Blender Skills](https://blender-skills.vercel.app) - Pack of 95 Blender skills for modeling, sculpting, materials, lighting, rigging and game-engine export, with Blender MCP setup for Claude Code, Cursor, Codex and Kiro. `Free · open source (MIT) · local · MCP · 9.0k stars · checked 2026-12-22`.
+- [Bob](https://github.com/Bndrwe/bob) - Single-binary 3D modeling, lighting and path-tracing engine built for AI agents with a CLI and MCP server that checks scripts and exports files editable in Blender. `Free · open source (MIT) · local · MCP · 2.9k stars · checked 2026-12-22`.
+- [blender-anything](https://github.com/TiElixir/blender-anything) - Claude Code plugin and skill that reconstructs an editable real-scale Blender scene from phone video, measuring dimensions and labeling estimated geometry. `Free · open source (MIT) · local · 1.9k stars · checked 2026-12-22`.
 
 ## Make vectors and motion
 
@@ -203,6 +207,7 @@ Vector generation, vectorising and agent-driven animation.
 - [QuiverAI](https://quiver.ai) - Generates, vectorizes, edits and animates editable SVGs and matching icon sets with its Arrow models, from a web canvas, an API, a CLI or an MCP server. `Freemium · proprietary · cloud · MCP · checked 2026-12-16`.
 - [Anime.js Editor](https://animejs.com/editor) - Local visual editor for Anime.js animations that saves edits into your code and picks up changes a coding agent makes to the same files. `Free · proprietary · local · checked 2026-12-17`.
 - [svgdiagram](https://svgdiagram.ai) - Library of 1,073 SVG diagram templates that an agent fills from JSON and renders locally, with a CLI, a stdio MCP server, an agent skill, a JS SDK and a browser editor. `Freemium · open source (AGPL-3.0 with output grant for generated diagrams) · local or hosted · MCP · 220 stars · checked 2026-12-21`.
+- [vork](https://vork.world) - Code-driven 2D motion graphics, 3D and VFX rendering engine written in Rust on Vulkan and Metal for coding agents. `Free · open source (MIT OR Apache-2.0) · local · 2.8k stars · checked 2026-12-22`.
 
 ## Check what agents built
 

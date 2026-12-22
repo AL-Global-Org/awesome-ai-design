@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 139 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 144 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -136,6 +136,8 @@ ui taste (https://www.uitaste.dev): Claude Code skill with a library of captured
 
 design-dna (https://github.com/zanwei/design-dna): Agent skill that turns reference screenshots, images or URLs into a Design DNA JSON of tokens, qualitative style and visual effects, then builds new UI from that profile and your content. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Cursor. Link checked 2026-12-14.
 
+Dashboard Design (https://github.com/abdiraimov-otabek/dashboard-design-skill): Agent skill for designing, building and screenshot-auditing data dashboards in React with Tailwind v4 and SwiftUI with Swift Charts. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-22.
+
 ## Keep output on your design system
 
 Components, tokens and docs that keep generated UI on-brand.
@@ -234,6 +236,12 @@ Greenware (https://greenware.dev): Python toolkit for building revisable 3D game
 
 viczx-sculpt (https://github.com/viczx1/viczx-sculpt): Text-to-3D modelling engine in Rust for AI agents that turns scripts into textured, rigged glTF models, with a CLI and an MCP server, no GPU or Blender required. It is free and open source under GPL-3.0. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Cursor, Codex. Link checked 2026-12-21.
 
+Blender Skills (https://blender-skills.vercel.app): Pack of 95 Blender skills for modeling, sculpting, materials, lighting, rigging and game-engine export, with Blender MCP setup for Claude Code, Cursor, Codex and Kiro. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Cursor, Codex. Link checked 2026-12-22.
+
+Bob (https://github.com/Bndrwe/bob): Single-binary 3D modeling, lighting and path-tracing engine built for AI agents with a CLI and MCP server that checks scripts and exports files editable in Blender. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-22.
+
+blender-anything (https://github.com/TiElixir/blender-anything): Claude Code plugin and skill that reconstructs an editable real-scale Blender scene from phone video, measuring dimensions and labeling estimated geometry. It is free and open source under MIT. Runs: local. Its docs name Claude Code. Link checked 2026-12-22.
+
 ## Make vectors and motion
 
 Vector generation, vectorising and agent-driven animation.
@@ -297,6 +305,8 @@ QuiverAI (https://quiver.ai): Generates, vectorizes, edits and animates editable
 Anime.js Editor (https://animejs.com/editor): Local visual editor for Anime.js animations that saves edits into your code and picks up changes a coding agent makes to the same files. It is free and proprietary. Runs: local. Link checked 2026-12-17.
 
 svgdiagram (https://svgdiagram.ai): Library of 1,073 SVG diagram templates that an agent fills from JSON and renders locally, with a CLI, a stdio MCP server, an agent skill, a JS SDK and a browser editor. It is freemium and open source under AGPL-3.0 with output grant for generated diagrams. Runs: local or hosted. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-21.
+
+vork (https://vork.world): Code-driven 2D motion graphics, 3D and VFX rendering engine written in Rust on Vulkan and Metal for coding agents. It is free and open source under MIT OR Apache-2.0. Runs: local. Its docs name Claude Code, Codex. Link checked 2026-12-22.
 
 ## Check what agents built
 
