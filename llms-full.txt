@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 144 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 149 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -138,6 +138,8 @@ design-dna (https://github.com/zanwei/design-dna): Agent skill that turns refere
 
 Dashboard Design (https://github.com/abdiraimov-otabek/dashboard-design-skill): Agent skill for designing, building and screenshot-auditing data dashboards in React with Tailwind v4 and SwiftUI with Swift Charts. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-22.
 
+MengTo Agent Skills (https://github.com/MengTo/Skills): Open-source SKILL.md collection for landing pages, interactive UI effects, 3D web scenes and games for Codex, Claude Code and Cursor. It is free and open source under MIT. Runs: local. Its docs name Codex, Claude Code, Cursor. Link checked 2026-12-23.
+
 ## Keep output on your design system
 
 Components, tokens and docs that keep generated UI on-brand.
@@ -242,6 +244,8 @@ Bob (https://github.com/Bndrwe/bob): Single-binary 3D modeling, lighting and pat
 
 blender-anything (https://github.com/TiElixir/blender-anything): Claude Code plugin and skill that reconstructs an editable real-scale Blender scene from phone video, measuring dimensions and labeling estimated geometry. It is free and open source under MIT. Runs: local. Its docs name Claude Code. Link checked 2026-12-22.
 
+Anyone3D (https://github.com/CharlieDreemur/Anyone3D): Agent skill that turns a portrait into an editable 3D head in Blender with expression sheets, face fitting, shape keys and modeled mouth geometry. It is free and open source under MIT. Runs: local. Its docs name Codex. Link checked 2026-12-23.
+
 ## Make vectors and motion
 
 Vector generation, vectorising and agent-driven animation.
@@ -307,6 +311,12 @@ Anime.js Editor (https://animejs.com/editor): Local visual editor for Anime.js a
 svgdiagram (https://svgdiagram.ai): Library of 1,073 SVG diagram templates that an agent fills from JSON and renders locally, with a CLI, a stdio MCP server, an agent skill, a JS SDK and a browser editor. It is freemium and open source under AGPL-3.0 with output grant for generated diagrams. Runs: local or hosted. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-21.
 
 vork (https://vork.world): Code-driven 2D motion graphics, 3D and VFX rendering engine written in Rust on Vulkan and Metal for coding agents. It is free and open source under MIT OR Apache-2.0. Runs: local. Its docs name Claude Code, Codex. Link checked 2026-12-22.
+
+MotionUIKit (https://motionuikit.io/): Animated UI component, section, background and template library for React, Next.js, Astro and HTML, installable by AI agents via CLI or remote MCP server. It is freemium and proprietary. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Cursor, Codex. Link checked 2026-12-23.
+
+Next AI Draw.io (https://next-ai-drawio.jiang.jp/): AI diagramming web app, desktop app and MCP server that draws and edits live draw.io canvases with version history and .drawio, PNG and SVG export. It is free and open source under Apache-2.0. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Cursor, Codex. Link checked 2026-12-23.
+
+Icon Design (https://github.com/Jaksenc/icon-design): Agent skill for matching existing app icons, auditing SVG folders and drawing custom product icon sets with UI-size light and dark checks. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-23.
 
 ## Check what agents built
 

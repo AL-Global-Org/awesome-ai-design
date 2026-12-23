@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-144 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+149 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -111,6 +111,7 @@ Skills, specs and guidelines that change what an agent designs, not only how fas
 - [ui taste](https://www.uitaste.dev) - Claude Code skill with a library of captured screens from well-designed products, the tokens measured on each page, a reference search and a review of what the agent renders against signs of generated UI. `Free · open source (MIT) · local · 76 stars · checked 2026-12-07`.
 - [design-dna](https://github.com/zanwei/design-dna) - Agent skill that turns reference screenshots, images or URLs into a Design DNA JSON of tokens, qualitative style and visual effects, then builds new UI from that profile and your content. `Free · open source (MIT) · local · 2.2k stars · checked 2026-12-14`.
 - [Dashboard Design](https://github.com/abdiraimov-otabek/dashboard-design-skill) - Agent skill for designing, building and screenshot-auditing data dashboards in React with Tailwind v4 and SwiftUI with Swift Charts. `Free · open source (MIT) · local · 1.6k stars · checked 2026-12-22`.
+- [MengTo Agent Skills](https://github.com/MengTo/Skills) - Open-source SKILL.md collection for landing pages, interactive UI effects, 3D web scenes and games for Codex, Claude Code and Cursor. `Free · open source (MIT) · local · 13.2k stars · checked 2026-12-23`.
 
 ## Keep output on your design system
 
@@ -172,6 +173,7 @@ Generate, edit and check 3D assets with models and agents.
 - [Blender Skills](https://blender-skills.vercel.app) - Pack of 95 Blender skills for modeling, sculpting, materials, lighting, rigging and game-engine export, with Blender MCP setup for Claude Code, Cursor, Codex and Kiro. `Free · open source (MIT) · local · MCP · 9.0k stars · checked 2026-12-22`.
 - [Bob](https://github.com/Bndrwe/bob) - Single-binary 3D modeling, lighting and path-tracing engine built for AI agents with a CLI and MCP server that checks scripts and exports files editable in Blender. `Free · open source (MIT) · local · MCP · 2.9k stars · checked 2026-12-22`.
 - [blender-anything](https://github.com/TiElixir/blender-anything) - Claude Code plugin and skill that reconstructs an editable real-scale Blender scene from phone video, measuring dimensions and labeling estimated geometry. `Free · open source (MIT) · local · 1.9k stars · checked 2026-12-22`.
+- [Anyone3D](https://github.com/CharlieDreemur/Anyone3D) - Agent skill that turns a portrait into an editable 3D head in Blender with expression sheets, face fitting, shape keys and modeled mouth geometry. `Free · open source (MIT) · local · 407 stars · checked 2026-12-23`.
 
 ## Make vectors and motion
 
@@ -208,6 +210,9 @@ Vector generation, vectorising and agent-driven animation.
 - [Anime.js Editor](https://animejs.com/editor) - Local visual editor for Anime.js animations that saves edits into your code and picks up changes a coding agent makes to the same files. `Free · proprietary · local · checked 2026-12-17`.
 - [svgdiagram](https://svgdiagram.ai) - Library of 1,073 SVG diagram templates that an agent fills from JSON and renders locally, with a CLI, a stdio MCP server, an agent skill, a JS SDK and a browser editor. `Freemium · open source (AGPL-3.0 with output grant for generated diagrams) · local or hosted · MCP · 220 stars · checked 2026-12-21`.
 - [vork](https://vork.world) - Code-driven 2D motion graphics, 3D and VFX rendering engine written in Rust on Vulkan and Metal for coding agents. `Free · open source (MIT OR Apache-2.0) · local · 2.8k stars · checked 2026-12-22`.
+- [MotionUIKit](https://motionuikit.io/) - Animated UI component, section, background and template library for React, Next.js, Astro and HTML, installable by AI agents via CLI or remote MCP server. `Freemium · proprietary · cloud · MCP · checked 2026-12-23`.
+- [Next AI Draw.io](https://next-ai-drawio.jiang.jp/) - AI diagramming web app, desktop app and MCP server that draws and edits live draw.io canvases with version history and .drawio, PNG and SVG export. `Free · open source (Apache-2.0) · cloud · MCP · 37.7k stars · checked 2026-12-23`.
+- [Icon Design](https://github.com/Jaksenc/icon-design) - Agent skill for matching existing app icons, auditing SVG folders and drawing custom product icon sets with UI-size light and dark checks. `Free · open source (MIT) · local · 1.1k stars · checked 2026-12-23`.
 
 ## Check what agents built
 
